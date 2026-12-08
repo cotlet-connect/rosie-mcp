@@ -139,7 +139,7 @@ As an API endpoint: Yes. Save the missed-quote list as an endpoint in Cotlet and
 
 #### How do I get Rosie calls into my CRM as new leads?
 
-Partly. Rosie's Zapier app sends new calls and bookings to other apps as they happen. For past calls, summaries and callbacks, Cotlet lets your agent read them in your Rosie dashboard and add each caller with a job request to your CRM. Nothing is added until you say yes.
+Yes. Rosie has no CRM push for past calls. With Cotlet, an automation checks your Rosie dashboard every morning, reads each new call with a job request and adds the caller to your CRM as a lead with name, phone and reason. Nothing is added until you say yes to the rule once. After that it runs on its own.
 
 Ask your agent: "Add yesterday's Rosie calls that asked for a job to my CRM as new leads with name, phone and the reason for the call."
 
